@@ -1,0 +1,9 @@
+# 忽略当前项目的虚拟环境（重点：对应你的day1venv）
+day1venv/
+# 忽略Python缓存文件
+__pycache__/
+*.pyc
+# 忽略CSV大文件（可选，根据需要保留）
+*.csv
+# 忽略VS Code配置文件（可选）
+.vscode/

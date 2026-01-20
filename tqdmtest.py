@@ -1,0 +1,4 @@
+from tqdm import tqdm
+import time
+for i in tqdm(range(100)):
+    time.sleep(0.01)  # Simulate work by sleeping for 0.1 seconds
